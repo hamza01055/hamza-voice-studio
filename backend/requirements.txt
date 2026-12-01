@@ -1,14 +1,14 @@
 # Pinned, verified versions (Python 3.11). Install: pip install -r backend/requirements.txt
-sherpa-onnx==1.13.8
-sherpa-onnx-core==1.13.8
-fastapi==0.142.2
-starlette==1.7.0
-uvicorn[standard]==0.54.0
-pydantic==2.13.5
-pydantic-settings==2.15.0
-SQLAlchemy==2.1.1
-alembic==1.20.0
-python-multipart==0.0.32
+sherpa-onnx==2.0.3
+sherpa-onnx-core==2.0.3
+fastapi==0.165.0
+starlette==1.10.0
+uvicorn[standard]==0.55.0
+pydantic==2.14.4
+pydantic-settings==2.16.3
+SQLAlchemy==2.1.9
+alembic==1.20.1
+python-multipart==0.0.34
 numpy==2.4.6
 soundfile==0.14.0
 psutil==7.2.2
